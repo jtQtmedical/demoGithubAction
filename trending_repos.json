@@ -1,80 +1,5 @@
 [
   {
-    "date": "2026-10-29",
-    "repos": [
-      {
-        "name": "HKUDS /DeepTutor",
-        "description": "DeepTutor: Lifelong Personalized Tutoring.https://deeptutor.info/.",
-        "language": "Python",
-        "stars": "49,623",
-        "crawled_at": "2026-10-29T18:40:26.426991"
-      },
-      {
-        "name": "obra /superpowers",
-        "description": "An agentic skills framework & software development methodology that works.",
-        "language": "Shell",
-        "stars": "308,293",
-        "crawled_at": "2026-10-29T18:40:26.427205"
-      },
-      {
-        "name": "pbakaus /impeccable",
-        "description": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
-        "language": "Rust",
-        "stars": "94,939",
-        "crawled_at": "2026-10-29T18:40:26.427369"
-      },
-      {
-        "name": "JetBrains /thinkrail",
-        "description": "Vibe code with pi in a lightweight, real IDE that customises itself around the way you work — The Vibe You Need",
-        "language": "TypeScript",
-        "stars": "5,876",
-        "crawled_at": "2026-10-29T18:40:26.427524"
-      },
-      {
-        "name": "milind-soni /OpenMausBot",
-        "description": "Open-source Grok Bot alternative with a virtual machine that bots can use",
-        "language": "TypeScript",
-        "stars": "7,300",
-        "crawled_at": "2026-10-29T18:40:26.427715"
-      },
-      {
-        "name": "nightly-labs /openbot",
-        "description": "A local-first desktop workspace for persistent AI teammates. Run Codex, Claude, and Grok with dedicated workspaces, task queues, file sharing, browser control, and agent-to-agent collaboration.",
-        "language": "TypeScript",
-        "stars": "3,753",
-        "crawled_at": "2026-10-29T18:40:26.427920"
-      },
-      {
-        "name": "elayadesign /ai-design-skills",
-        "description": "無描述",
-        "language": "未知",
-        "stars": "11,952",
-        "crawled_at": "2026-10-29T18:40:26.428131"
-      },
-      {
-        "name": "thedotmack /claude-mem",
-        "description": "Persistent Context Across Sessions for Every Agent – Captures everything your agent does during sessions, compresses it with AI, and injects relevant context back into future sessions. Works with Claude Code, OpenClaw, Codex, Gemini, Hermes, Copilot, OpenCode + More",
-        "language": "TypeScript",
-        "stars": "104,515",
-        "crawled_at": "2026-10-29T18:40:26.428322"
-      },
-      {
-        "name": "CopilotKit /OpenBot",
-        "description": "Open-source AI coworkers that each get a computer of their own: a browser, files and tools, with every action decided before it happens and recorded after. Bring any AG-UI agent.",
-        "language": "TypeScript",
-        "stars": "7,979",
-        "crawled_at": "2026-10-29T18:40:26.428503"
-      },
-      {
-        "name": "togg53192-cmd /jailbreaks",
-        "description": "LIST OF ALL MY JAILBREAKS",
-        "language": "未知",
-        "stars": "8,561",
-        "crawled_at": "2026-10-29T18:40:26.428664"
-      }
-    ]
-  },
-  {
     "date": "2026-10-30",
     "repos": [
       {
@@ -2239,6 +2164,81 @@
         "language": "Python",
         "stars": "76,315",
         "crawled_at": "2026-11-27T21:41:14.712758"
+      }
+    ]
+  },
+  {
+    "date": "2026-11-28",
+    "repos": [
+      {
+        "name": "elementalsouls /Claude-BugHunter",
+        "description": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
+        "language": "Python",
+        "stars": "27,153",
+        "crawled_at": "2026-11-28T20:37:33.953643"
+      },
+      {
+        "name": "obra /superpowers",
+        "description": "An agentic skills framework & software development methodology that works.",
+        "language": "Shell",
+        "stars": "329,007",
+        "crawled_at": "2026-11-28T20:37:33.953810"
+      },
+      {
+        "name": "HKUDS /CLI-Anything",
+        "description": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub:https://clianything.cc/",
+        "language": "Python",
+        "stars": "67,455",
+        "crawled_at": "2026-11-28T20:37:33.953953"
+      },
+      {
+        "name": "jingyaogong /minimind",
+        "description": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
+        "language": "Python",
+        "stars": "72,531",
+        "crawled_at": "2026-11-28T20:37:33.954075"
+      },
+      {
+        "name": "cursor /plugins",
+        "description": "Cursor plugin specification and official plugins",
+        "language": "TypeScript",
+        "stars": "20,161",
+        "crawled_at": "2026-11-28T20:37:33.954196"
+      },
+      {
+        "name": "firecrawl /firecrawl",
+        "description": "Knowledge infrastructure to make your agents smarter. Search, scrape and access 550+ data providers through one API.",
+        "language": "TypeScript",
+        "stars": "212,205",
+        "crawled_at": "2026-11-28T20:37:33.954317"
+      },
+      {
+        "name": "nginx /nginx",
+        "description": "The official NGINX Open Source repository.",
+        "language": "C",
+        "stars": "33,743",
+        "crawled_at": "2026-11-28T20:37:33.954439"
+      },
+      {
+        "name": "openvinotoolkit /openvino",
+        "description": "OpenVINO™ is an open source toolkit for optimizing and deploying AI inference",
+        "language": "C++",
+        "stars": "13,019",
+        "crawled_at": "2026-11-28T20:37:33.954559"
+      },
+      {
+        "name": "cathrynlavery /diagram-design",
+        "description": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 52 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
+        "language": "HTML",
+        "stars": "74,874",
+        "crawled_at": "2026-11-28T20:37:33.954710"
+      },
+      {
+        "name": "mvanhorn /last30days-skill",
+        "description": "AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary",
+        "language": "Python",
+        "stars": "76,781",
+        "crawled_at": "2026-11-28T20:37:33.954829"
       }
     ]
   }
