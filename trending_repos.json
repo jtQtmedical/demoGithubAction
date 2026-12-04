@@ -1,80 +1,5 @@
 [
   {
-    "date": "2026-11-03",
-    "repos": [
-      {
-        "name": "thedotmack /claude-mem",
-        "description": "Persistent Context Across Sessions for Every Agent – Captures everything your agent does during sessions, compresses it with AI, and injects relevant context back into future sessions. Works with Claude Code, OpenClaw, Codex, Gemini, Hermes, Copilot, OpenCode + More",
-        "language": "TypeScript",
-        "stars": "111,701",
-        "crawled_at": "2026-11-03T19:51:31.048815"
-      },
-      {
-        "name": "vercel-labs /agent-desktop",
-        "description": "Computer use CLI for AI agents",
-        "language": "Rust",
-        "stars": "12,348",
-        "crawled_at": "2026-11-03T19:51:31.049038"
-      },
-      {
-        "name": "max-sixty /worktrunk",
-        "description": "Worktrunk is a CLI for Git worktree management, designed for parallel AI agent workflows",
-        "language": "Rust",
-        "stars": "10,405",
-        "crawled_at": "2026-11-03T19:51:31.049233"
-      },
-      {
-        "name": "JustVugg /colibri",
-        "description": "A hierarchical inference engine for frontier MoE models: hot experts on the GPU (CUDA, Vulkan), warm ones in RAM, cold ones streamed from NVMe. Written in C, runs on the hardware you already own.",
-        "language": "C",
-        "stars": "47,149",
-        "crawled_at": "2026-11-03T19:51:31.049423"
-      },
-      {
-        "name": "mattpocock /skills",
-        "description": "Skills for Real Engineers. Straight from my .agents directory.",
-        "language": "Shell",
-        "stars": "311,239",
-        "crawled_at": "2026-11-03T19:51:31.049643"
-      },
-      {
-        "name": "p-e-w /heretic",
-        "description": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
-        "language": "Python",
-        "stars": "38,664",
-        "crawled_at": "2026-11-03T19:51:31.049834"
-      },
-      {
-        "name": "spotify /portal-ai-plugins",
-        "description": "無描述",
-        "language": "TypeScript",
-        "stars": "2,999",
-        "crawled_at": "2026-11-03T19:51:31.050052"
-      },
-      {
-        "name": "floci-io /floci",
-        "description": "Light, fluffy, and always free - The AWS Local Emulator alternative",
-        "language": "Java",
-        "stars": "28,589",
-        "crawled_at": "2026-11-03T19:51:31.050282"
-      },
-      {
-        "name": "Usagi-org /ai-goofish-monitor",
-        "description": "基于 Playwright 和AI实现的闲鱼多任务实时/定时监控与智能分析系统，配备了功能完善的后台管理UI。帮助用户从闲鱼海量商品中，找到心仪产品。",
-        "language": "Python",
-        "stars": "16,308",
-        "crawled_at": "2026-11-03T19:51:31.050476"
-      },
-      {
-        "name": "anomalyco /hex",
-        "description": "Local voice dictation for mac, windows and linux",
-        "language": "Rust",
-        "stars": "4,451",
-        "crawled_at": "2026-11-03T19:51:31.050699"
-      }
-    ]
-  },
-  {
     "date": "2026-11-04",
     "repos": [
       {
@@ -2239,6 +2164,81 @@
         "language": "Python",
         "stars": "80,029",
         "crawled_at": "2026-12-03T15:20:14.526229"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-04",
+    "repos": [
+      {
+        "name": "mattpocock /skills",
+        "description": "Skills for Real Engineers. Straight from my .agents directory.",
+        "language": "Shell",
+        "stars": "339,427",
+        "crawled_at": "2026-12-04T21:14:36.329617"
+      },
+      {
+        "name": "bitcoin /bitcoin",
+        "description": "Bitcoin Core integration/staging tree",
+        "language": "C++",
+        "stars": "90,990",
+        "crawled_at": "2026-12-04T21:14:36.329810"
+      },
+      {
+        "name": "thesysdev /openui",
+        "description": "The Open Standard for Generative UI",
+        "language": "TypeScript",
+        "stars": "17,083",
+        "crawled_at": "2026-12-04T21:14:36.330005"
+      },
+      {
+        "name": "andrewyng /openworker",
+        "description": "無描述",
+        "language": "Python",
+        "stars": "20,354",
+        "crawled_at": "2026-12-04T21:14:36.330208"
+      },
+      {
+        "name": "Universidade-Livre /ciencia-da-computacao",
+        "description": "🎓 Um caminho para a educação autodidata em Ciência da Computação!",
+        "language": "未知",
+        "stars": "21,283",
+        "crawled_at": "2026-12-04T21:14:36.330405"
+      },
+      {
+        "name": "ravindu644 /Droidspaces-OSS",
+        "description": "A lightweight, LXC-like container runtime for Android and Linux. Run full Linux distributions natively with zero performance penalty",
+        "language": "Kotlin",
+        "stars": "3,033",
+        "crawled_at": "2026-12-04T21:14:36.330585"
+      },
+      {
+        "name": "Infisical /infisical",
+        "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
+        "language": "TypeScript",
+        "stars": "31,276",
+        "crawled_at": "2026-12-04T21:14:36.330799"
+      },
+      {
+        "name": "cursor /plugins",
+        "description": "Cursor plugin specification and official plugins",
+        "language": "TypeScript",
+        "stars": "21,631",
+        "crawled_at": "2026-12-04T21:14:36.330989"
+      },
+      {
+        "name": "ChromeDevTools /chrome-devtools-mcp",
+        "description": "Chrome DevTools for coding agents",
+        "language": "TypeScript",
+        "stars": "60,568",
+        "crawled_at": "2026-12-04T21:14:36.331168"
+      },
+      {
+        "name": "TauricResearch /TradingAgents",
+        "description": "TradingAgents: Towards Agentic Finance Research",
+        "language": "TypeScript",
+        "stars": "125,025",
+        "crawled_at": "2026-12-04T21:14:36.331349"
       }
     ]
   }
