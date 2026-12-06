@@ -1,80 +1,5 @@
 [
   {
-    "date": "2026-11-05",
-    "repos": [
-      {
-        "name": "NVIDIA /auto-ontology",
-        "description": "Auto Ontology is a Python framework for building semantic, graph-based reasoning layers over data. It enables deterministic query generation, better context retrieval, and more explainable AI for LLM and agent workflows.",
-        "language": "Python",
-        "stars": "7,060",
-        "crawled_at": "2026-11-05T20:19:00.042139"
-      },
-      {
-        "name": "mattpocock /skills",
-        "description": "Skills for Real Engineers. Straight from my .agents directory.",
-        "language": "Shell",
-        "stars": "314,957",
-        "crawled_at": "2026-11-05T20:19:00.042384"
-      },
-      {
-        "name": "garrytan /gstack",
-        "description": "Use Garry Tan's exact Claude Code setup: 23 opinionated tools that serve as CEO, Designer, Eng Manager, Release Manager, Doc Engineer, and QA",
-        "language": "TypeScript",
-        "stars": "139,852",
-        "crawled_at": "2026-11-05T20:19:00.042573"
-      },
-      {
-        "name": "Usagi-org /ai-goofish-monitor",
-        "description": "基于 Playwright 和AI实现的闲鱼多任务实时/定时监控与智能分析系统，配备了功能完善的后台管理UI。帮助用户从闲鱼海量商品中，找到心仪产品。",
-        "language": "Python",
-        "stars": "17,474",
-        "crawled_at": "2026-11-05T20:19:00.042764"
-      },
-      {
-        "name": "D4Vinci /Scrapling",
-        "description": "🕷️ The BEST Web Scraping framework that handles everything from a single request to a full-scale crawl! Don't be shy, join here:https://discord.gg/EMgGbDceNQand follow here for daily tips and tricks:https://x.com/Scrapling_dev",
-        "language": "Python",
-        "stars": "97,805",
-        "crawled_at": "2026-11-05T20:19:00.043004"
-      },
-      {
-        "name": "vercel-labs /agent-desktop",
-        "description": "Computer use CLI for AI agents",
-        "language": "Rust",
-        "stars": "16,647",
-        "crawled_at": "2026-11-05T20:19:00.043200"
-      },
-      {
-        "name": "max-sixty /worktrunk",
-        "description": "Worktrunk is a CLI for Git worktree management, designed for parallel AI agent workflows",
-        "language": "Rust",
-        "stars": "11,443",
-        "crawled_at": "2026-11-05T20:19:00.043386"
-      },
-      {
-        "name": "lz4 /lz4",
-        "description": "Extremely Fast Compression algorithm",
-        "language": "C",
-        "stars": "12,333",
-        "crawled_at": "2026-11-05T20:19:00.043565"
-      },
-      {
-        "name": "google /skills",
-        "description": "Agent Skills for Google products and technologies",
-        "language": "Python",
-        "stars": "22,288",
-        "crawled_at": "2026-11-05T20:19:00.043744"
-      },
-      {
-        "name": "vercel-labs /agent-browser",
-        "description": "Browser automation CLI for AI agents",
-        "language": "Rust",
-        "stars": "45,793",
-        "crawled_at": "2026-11-05T20:19:00.043930"
-      }
-    ]
-  },
-  {
     "date": "2026-11-06",
     "repos": [
       {
@@ -2239,6 +2164,81 @@
         "language": "Python",
         "stars": "77,156",
         "crawled_at": "2026-12-05T20:57:28.621485"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-06",
+    "repos": [
+      {
+        "name": "Niko1221 /Strata",
+        "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
+        "language": "C++",
+        "stars": "53,561",
+        "crawled_at": "2026-12-06T20:58:39.157660"
+      },
+      {
+        "name": "bitcoin /bitcoin",
+        "description": "Bitcoin Core integration/staging tree",
+        "language": "C++",
+        "stars": "91,627",
+        "crawled_at": "2026-12-06T20:58:39.157778"
+      },
+      {
+        "name": "andrewyng /openworker",
+        "description": "無描述",
+        "language": "Python",
+        "stars": "21,294",
+        "crawled_at": "2026-12-06T20:58:39.157915"
+      },
+      {
+        "name": "jundot /omlx",
+        "description": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
+        "language": "Python",
+        "stars": "24,713",
+        "crawled_at": "2026-12-06T20:58:39.158022"
+      },
+      {
+        "name": "Infisical /infisical",
+        "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
+        "language": "TypeScript",
+        "stars": "32,502",
+        "crawled_at": "2026-12-06T20:58:39.158151"
+      },
+      {
+        "name": "ChromeDevTools /chrome-devtools-mcp",
+        "description": "Chrome DevTools for coding agents",
+        "language": "TypeScript",
+        "stars": "61,298",
+        "crawled_at": "2026-12-06T20:58:39.158256"
+      },
+      {
+        "name": "debpalash /VoiceStudio",
+        "description": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
+        "language": "Python",
+        "stars": "124,372",
+        "crawled_at": "2026-12-06T20:58:39.158382"
+      },
+      {
+        "name": "RinDig /icm-architect",
+        "description": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
+        "language": "Python",
+        "stars": "7,135",
+        "crawled_at": "2026-12-06T20:58:39.158485"
+      },
+      {
+        "name": "unslothai /unsloth",
+        "description": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
+        "language": "Python",
+        "stars": "81,611",
+        "crawled_at": "2026-12-06T20:58:39.158608"
+      },
+      {
+        "name": "thesysdev /openui",
+        "description": "The Open Standard for Generative UI",
+        "language": "TypeScript",
+        "stars": "19,139",
+        "crawled_at": "2026-12-06T20:58:39.158710"
       }
     ]
   }
