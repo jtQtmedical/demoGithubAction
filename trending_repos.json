@@ -1,80 +1,5 @@
 [
   {
-    "date": "2026-11-07",
-    "repos": [
-      {
-        "name": "vercel-labs /agent-browser",
-        "description": "Browser automation CLI for AI agents",
-        "language": "Rust",
-        "stars": "46,632",
-        "crawled_at": "2026-11-07T17:52:35.908117"
-      },
-      {
-        "name": "cloudflare /security-audit-skill",
-        "description": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
-        "language": "JavaScript",
-        "stars": "65,286",
-        "crawled_at": "2026-11-07T17:52:35.908226"
-      },
-      {
-        "name": "google /skills",
-        "description": "Agent Skills for Google products and technologies",
-        "language": "Python",
-        "stars": "23,216",
-        "crawled_at": "2026-11-07T17:52:35.908326"
-      },
-      {
-        "name": "mattpocock /skills",
-        "description": "Skills for Real Engineers. Straight from my .agents directory.",
-        "language": "Shell",
-        "stars": "317,444",
-        "crawled_at": "2026-11-07T17:52:35.908436"
-      },
-      {
-        "name": "anthropics /skills",
-        "description": "Public repository for Agent Skills",
-        "language": "Python",
-        "stars": "188,560",
-        "crawled_at": "2026-11-07T17:52:35.908531"
-      },
-      {
-        "name": "meta /astryx",
-        "description": "An open source design system that's fully customizable and agent ready",
-        "language": "TypeScript",
-        "stars": "14,300",
-        "crawled_at": "2026-11-07T17:52:35.908623"
-      },
-      {
-        "name": "prometheus /prometheus",
-        "description": "The Prometheus monitoring system and time series database.",
-        "language": "Go",
-        "stars": "67,365",
-        "crawled_at": "2026-11-07T17:52:35.908718"
-      },
-      {
-        "name": "sherlock-project /sherlock",
-        "description": "Hunt down social media accounts by username across social networks",
-        "language": "Python",
-        "stars": "100,036",
-        "crawled_at": "2026-11-07T17:52:35.908805"
-      },
-      {
-        "name": "milind-soni /OpenMausBot",
-        "description": "Open-source Grok Bot alternative with a virtual machine that bots can use",
-        "language": "TypeScript",
-        "stars": "16,694",
-        "crawled_at": "2026-11-07T17:52:35.908910"
-      },
-      {
-        "name": "astral-sh /ruff",
-        "description": "An extremely fast Python linter and code formatter, written in Rust.",
-        "language": "Rust",
-        "stars": "50,898",
-        "crawled_at": "2026-11-07T17:52:35.909037"
-      }
-    ]
-  },
-  {
     "date": "2026-11-08",
     "repos": [
       {
@@ -2239,6 +2164,81 @@
         "language": "未知",
         "stars": "54,402",
         "crawled_at": "2026-12-08T02:38:46.043135"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-08",
+    "repos": [
+      {
+        "name": "ChromeDevTools /chrome-devtools-mcp",
+        "description": "Chrome DevTools for coding agents",
+        "language": "TypeScript",
+        "stars": "62,217",
+        "crawled_at": "2026-12-08T23:48:32.430583"
+      },
+      {
+        "name": "helm /helm",
+        "description": "The Kubernetes Package Manager",
+        "language": "Go",
+        "stars": "30,719",
+        "crawled_at": "2026-12-08T23:48:32.430757"
+      },
+      {
+        "name": "RinDig /icm-architect",
+        "description": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
+        "language": "Python",
+        "stars": "10,001",
+        "crawled_at": "2026-12-08T23:48:32.430908"
+      },
+      {
+        "name": "ruvnet /ruflo",
+        "description": "🌊 The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI systems. Features adaptive memory, self-learning intelligence, federation, vector RAG integration, and native Claude Code / Codex / Hermes and many more Integrated",
+        "language": "TypeScript",
+        "stars": "83,383",
+        "crawled_at": "2026-12-08T23:48:32.431048"
+      },
+      {
+        "name": "prettier /prettier",
+        "description": "Prettier is an opinionated code formatter.",
+        "language": "JavaScript",
+        "stars": "52,654",
+        "crawled_at": "2026-12-08T23:48:32.431222"
+      },
+      {
+        "name": "fluxcd /flux2",
+        "description": "Open and extensible continuous delivery solution for Kubernetes. Powered by GitOps Toolkit.",
+        "language": "Go",
+        "stars": "8,685",
+        "crawled_at": "2026-12-08T23:48:32.431365"
+      },
+      {
+        "name": "rohitg00 /ai-engineering-from-scratch",
+        "description": "Learn AI Engineering! Learn it. Build it. Ship it for others.",
+        "language": "Python",
+        "stars": "82,365",
+        "crawled_at": "2026-12-08T23:48:32.431536"
+      },
+      {
+        "name": "thesysdev /openui",
+        "description": "The Open Standard for Generative UI",
+        "language": "TypeScript",
+        "stars": "21,510",
+        "crawled_at": "2026-12-08T23:48:32.431675"
+      },
+      {
+        "name": "elastic /elasticsearch",
+        "description": "Free and Open Source, Distributed, RESTful Search Engine",
+        "language": "Java",
+        "stars": "79,083",
+        "crawled_at": "2026-12-08T23:48:32.431828"
+      },
+      {
+        "name": "nodejs /node",
+        "description": "Node.js JavaScript runtime ✨🐢🚀✨",
+        "language": "JavaScript",
+        "stars": "123,738",
+        "crawled_at": "2026-12-08T23:48:32.432005"
       }
     ]
   }
