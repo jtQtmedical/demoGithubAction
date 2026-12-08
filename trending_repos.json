@@ -1,80 +1,5 @@
 [
   {
-    "date": "2026-11-06",
-    "repos": [
-      {
-        "name": "zed-industries /zed",
-        "description": "Code at the speed of thought – Zed is a high-performance, multiplayer code editor from the creators of Atom and Tree-sitter.",
-        "language": "Rust",
-        "stars": "93,413",
-        "crawled_at": "2026-11-06T19:43:47.115832"
-      },
-      {
-        "name": "NVIDIA /auto-ontology",
-        "description": "Auto Ontology is a Python framework for building semantic, graph-based reasoning layers over data. It enables deterministic query generation, better context retrieval, and more explainable AI for LLM and agent workflows.",
-        "language": "Python",
-        "stars": "8,778",
-        "crawled_at": "2026-11-06T19:43:47.116028"
-      },
-      {
-        "name": "rails /rails",
-        "description": "Ruby on Rails",
-        "language": "Ruby",
-        "stars": "58,959",
-        "crawled_at": "2026-11-06T19:43:47.116209"
-      },
-      {
-        "name": "mpv-player /mpv",
-        "description": "🎥 Command line media player",
-        "language": "C",
-        "stars": "37,832",
-        "crawled_at": "2026-11-06T19:43:47.116395"
-      },
-      {
-        "name": "rust-lang /rust",
-        "description": "Empowering everyone to build reliable and efficient software.",
-        "language": "Rust",
-        "stars": "121,330",
-        "crawled_at": "2026-11-06T19:43:47.116573"
-      },
-      {
-        "name": "react /react",
-        "description": "The library for web and native user interfaces.",
-        "language": "JavaScript",
-        "stars": "252,171",
-        "crawled_at": "2026-11-06T19:43:47.116788"
-      },
-      {
-        "name": "angular /angular",
-        "description": "Deliver web apps with confidence 🚀",
-        "language": "TypeScript",
-        "stars": "101,247",
-        "crawled_at": "2026-11-06T19:43:47.116967"
-      },
-      {
-        "name": "symfony /symfony",
-        "description": "The Symfony PHP framework",
-        "language": "PHP",
-        "stars": "31,343",
-        "crawled_at": "2026-11-06T19:43:47.117145"
-      },
-      {
-        "name": "prometheus /prometheus",
-        "description": "The Prometheus monitoring system and time series database.",
-        "language": "Go",
-        "stars": "67,092",
-        "crawled_at": "2026-11-06T19:43:47.117320"
-      },
-      {
-        "name": "google /skills",
-        "description": "Agent Skills for Google products and technologies",
-        "language": "Python",
-        "stars": "22,766",
-        "crawled_at": "2026-11-06T19:43:47.117500"
-      }
-    ]
-  },
-  {
     "date": "2026-11-07",
     "repos": [
       {
@@ -2239,6 +2164,81 @@
         "language": "TypeScript",
         "stars": "19,139",
         "crawled_at": "2026-12-06T20:58:39.158710"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-08",
+    "repos": [
+      {
+        "name": "RinDig /icm-architect",
+        "description": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
+        "language": "Python",
+        "stars": "8,959",
+        "crawled_at": "2026-12-08T02:38:46.042287"
+      },
+      {
+        "name": "Niko1221 /Strata",
+        "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
+        "language": "C++",
+        "stars": "56,381",
+        "crawled_at": "2026-12-08T02:38:46.042406"
+      },
+      {
+        "name": "bitcoin /bitcoin",
+        "description": "Bitcoin Core integration/staging tree",
+        "language": "C++",
+        "stars": "92,087",
+        "crawled_at": "2026-12-08T02:38:46.042490"
+      },
+      {
+        "name": "thesysdev /openui",
+        "description": "The Open Standard for Generative UI",
+        "language": "TypeScript",
+        "stars": "20,706",
+        "crawled_at": "2026-12-08T02:38:46.042570"
+      },
+      {
+        "name": "Infisical /infisical",
+        "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
+        "language": "TypeScript",
+        "stars": "33,115",
+        "crawled_at": "2026-12-08T02:38:46.042669"
+      },
+      {
+        "name": "jesdga95 /basalt",
+        "description": "Local inference engine optimized for NVIDIA Blackwell",
+        "language": "C++",
+        "stars": "4,079",
+        "crawled_at": "2026-12-08T02:38:46.042780"
+      },
+      {
+        "name": "magnitudedev /magnitude",
+        "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+        "language": "Rust",
+        "stars": "11,908",
+        "crawled_at": "2026-12-08T02:38:46.042861"
+      },
+      {
+        "name": "unslothai /unsloth",
+        "description": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
+        "language": "Python",
+        "stars": "82,154",
+        "crawled_at": "2026-12-08T02:38:46.042964"
+      },
+      {
+        "name": "jundot /omlx",
+        "description": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
+        "language": "Python",
+        "stars": "25,034",
+        "crawled_at": "2026-12-08T02:38:46.043045"
+      },
+      {
+        "name": "lukasz-madon /awesome-remote-job",
+        "description": "A curated list of awesome remote jobs and resources. Inspired byhttps://github.com/vinta/awesome-python",
+        "language": "未知",
+        "stars": "54,402",
+        "crawled_at": "2026-12-08T02:38:46.043135"
       }
     ]
   }
