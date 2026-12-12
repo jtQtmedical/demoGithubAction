@@ -1,80 +1,5 @@
 [
   {
-    "date": "2026-11-10",
-    "repos": [
-      {
-        "name": "meta /astryx",
-        "description": "An open source design system that's fully customizable and agent ready",
-        "language": "TypeScript",
-        "stars": "22,422",
-        "crawled_at": "2026-11-10T20:02:50.132552"
-      },
-      {
-        "name": "anthropics /skills",
-        "description": "Public repository for Agent Skills",
-        "language": "Python",
-        "stars": "192,142",
-        "crawled_at": "2026-11-10T20:02:50.132651"
-      },
-      {
-        "name": "addyosmani /agent-skills",
-        "description": "Production-grade engineering skills for AI coding agents.",
-        "language": "JavaScript",
-        "stars": "115,036",
-        "crawled_at": "2026-11-10T20:02:50.132736"
-      },
-      {
-        "name": "anthropics /claude-quickstarts",
-        "description": "A collection of projects designed to help developers quickly get started with building deployable applications using the Claude API",
-        "language": "Python",
-        "stars": "20,407",
-        "crawled_at": "2026-11-10T20:02:50.132816"
-      },
-      {
-        "name": "google-deepmind /mujoco",
-        "description": "Multi-Joint dynamics with Contact. A general purpose physics simulator.",
-        "language": "C++",
-        "stars": "17,284",
-        "crawled_at": "2026-11-10T20:02:50.132895"
-      },
-      {
-        "name": "we-promise /sure",
-        "description": "The personal finance app for everyone (by everyone)",
-        "language": "Ruby",
-        "stars": "11,775",
-        "crawled_at": "2026-11-10T20:02:50.132976"
-      },
-      {
-        "name": "homeassistant-ai /ha-mcp",
-        "description": "Configure and automate Home Assistant with Claude, ChatGPT, and other AI assistants.",
-        "language": "Python",
-        "stars": "6,526",
-        "crawled_at": "2026-11-10T20:02:50.133058"
-      },
-      {
-        "name": "vercel-labs /agent-browser",
-        "description": "Browser automation CLI for AI agents",
-        "language": "Rust",
-        "stars": "49,106",
-        "crawled_at": "2026-11-10T20:02:50.133137"
-      },
-      {
-        "name": "sherlock-project /sherlock",
-        "description": "Hunt down social media accounts by username across social networks",
-        "language": "Python",
-        "stars": "108,756",
-        "crawled_at": "2026-11-10T20:02:50.133215"
-      },
-      {
-        "name": "tokio-rs /topcoat",
-        "description": "A batteries-included framework for building web apps",
-        "language": "Rust",
-        "stars": "6,722",
-        "crawled_at": "2026-11-10T20:02:50.133312"
-      }
-    ]
-  },
-  {
     "date": "2026-11-11",
     "repos": [
       {
@@ -2246,6 +2171,81 @@
         "language": "TypeScript",
         "stars": "3,103",
         "crawled_at": "2026-12-11T06:12:52.068983"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-12",
+    "repos": [
+      {
+        "name": "mksglu /context-mode",
+        "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+        "language": "JavaScript",
+        "stars": "37,064",
+        "crawled_at": "2026-12-12T06:10:52.582849"
+      },
+      {
+        "name": "cloudflare /security-audit-skill",
+        "description": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
+        "language": "JavaScript",
+        "stars": "85,501",
+        "crawled_at": "2026-12-12T06:10:52.582950"
+      },
+      {
+        "name": "langbot-app /LangBot",
+        "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
+        "language": "Python",
+        "stars": "23,260",
+        "crawled_at": "2026-12-12T06:10:52.583036"
+      },
+      {
+        "name": "koala73 /worldmonitor",
+        "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
+        "language": "TypeScript",
+        "stars": "93,081",
+        "crawled_at": "2026-12-12T06:10:52.583124"
+      },
+      {
+        "name": "KKKKhazix /khazix-skills",
+        "description": "数字生命卡兹克开源的 AI Skills 合集 | agent-cast（多模型协作）、leader、storage-analyzer、aihot、neat-freak、hv-analysis、khazix-writer — Claude Code, Codex & 40+ agents",
+        "language": "Python",
+        "stars": "23,545",
+        "crawled_at": "2026-12-12T06:10:52.583210"
+      },
+      {
+        "name": "hindsightai /hindsight",
+        "description": "Hindsight: Agent Memory That Learns",
+        "language": "Python",
+        "stars": "70,979",
+        "crawled_at": "2026-12-12T06:10:52.583294"
+      },
+      {
+        "name": "forcedotcom /sf-skills",
+        "description": "Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools.",
+        "language": "Python",
+        "stars": "1,548",
+        "crawled_at": "2026-12-12T06:10:52.583378"
+      },
+      {
+        "name": "MiniMax-AI /minimax-code",
+        "description": "MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints",
+        "language": "TypeScript",
+        "stars": "3,399",
+        "crawled_at": "2026-12-12T06:10:52.583460"
+      },
+      {
+        "name": "MervinPraison /PraisonAI",
+        "description": "Private AI agents for highly regulated teams, and for anyone who wants AI on their own computer. Open-source Python agent framework that runs fully offline.",
+        "language": "Python",
+        "stars": "10,085",
+        "crawled_at": "2026-12-12T06:10:52.583542"
+      },
+      {
+        "name": "DietrichGebert /ponytail",
+        "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
+        "language": "JavaScript",
+        "stars": "209,629",
+        "crawled_at": "2026-12-12T06:10:52.583644"
       }
     ]
   }
