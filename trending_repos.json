@@ -1,80 +1,5 @@
 [
   {
-    "date": "2026-11-11",
-    "repos": [
-      {
-        "name": "meta /astryx",
-        "description": "An open source design system that's fully customizable and agent ready",
-        "language": "TypeScript",
-        "stars": "24,688",
-        "crawled_at": "2026-11-11T19:53:30.576350"
-      },
-      {
-        "name": "ZhuLinsen /daily_stock_analysis",
-        "description": "LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。 LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision dashboard, automated notifications, and cost-free scheduled runs.",
-        "language": "Python",
-        "stars": "70,068",
-        "crawled_at": "2026-11-11T19:53:30.576543"
-      },
-      {
-        "name": "GoogleChrome /modern-web-guidance-src",
-        "description": "無描述",
-        "language": "TypeScript",
-        "stars": "1,636",
-        "crawled_at": "2026-11-11T19:53:30.576746"
-      },
-      {
-        "name": "shadcn /improve",
-        "description": "Use your most capable model to audit your codebase and write plans for cheaper models to execute.",
-        "language": "未知",
-        "stars": "10,713",
-        "crawled_at": "2026-11-11T19:53:30.576975"
-      },
-      {
-        "name": "addyosmani /agent-skills",
-        "description": "Production-grade engineering skills for AI coding agents.",
-        "language": "JavaScript",
-        "stars": "115,799",
-        "crawled_at": "2026-11-11T19:53:30.577175"
-      },
-      {
-        "name": "vercel-labs /agent-browser",
-        "description": "Browser automation CLI for AI agents",
-        "language": "Rust",
-        "stars": "49,776",
-        "crawled_at": "2026-11-11T19:53:30.577356"
-      },
-      {
-        "name": "we-promise /sure",
-        "description": "The personal finance app for everyone (by everyone)",
-        "language": "Ruby",
-        "stars": "12,785",
-        "crawled_at": "2026-11-11T19:53:30.577541"
-      },
-      {
-        "name": "homeassistant-ai /ha-mcp",
-        "description": "Configure and automate Home Assistant with Claude, ChatGPT, and other AI assistants.",
-        "language": "Python",
-        "stars": "7,205",
-        "crawled_at": "2026-11-11T19:53:30.577719"
-      },
-      {
-        "name": "openai /codex-security",
-        "description": "OpenAI's Codex Security CLI and TypeScript SDK for finding, validating, and fixing security vulnerabilities. npm:https://www.npmjs.com/package/@openai/codex-security",
-        "language": "TypeScript",
-        "stars": "11,604",
-        "crawled_at": "2026-11-11T19:53:30.577903"
-      },
-      {
-        "name": "TheAlgorithms /Java",
-        "description": "All Algorithms implemented in Java",
-        "language": "Java",
-        "stars": "66,955",
-        "crawled_at": "2026-11-11T19:53:30.578098"
-      }
-    ]
-  },
-  {
     "date": "2026-11-12",
     "repos": [
       {
@@ -2246,6 +2171,81 @@
         "language": "JavaScript",
         "stars": "209,629",
         "crawled_at": "2026-12-12T06:10:52.583644"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-13",
+    "repos": [
+      {
+        "name": "mksglu /context-mode",
+        "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+        "language": "JavaScript",
+        "stars": "38,048",
+        "crawled_at": "2026-12-13T04:56:30.950916"
+      },
+      {
+        "name": "zed-industries /gpui",
+        "description": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀",
+        "language": "Rust",
+        "stars": "6,105",
+        "crawled_at": "2026-12-13T04:56:30.951150"
+      },
+      {
+        "name": "langbot-app /LangBot",
+        "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
+        "language": "Python",
+        "stars": "24,036",
+        "crawled_at": "2026-12-13T04:56:30.951332"
+      },
+      {
+        "name": "BaaRai /ARTEX",
+        "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
+        "language": "Go",
+        "stars": "39,430",
+        "crawled_at": "2026-12-13T04:56:30.951520"
+      },
+      {
+        "name": "PathOfBuildingCommunity /PathOfBuilding-PoE2",
+        "description": "無描述",
+        "language": "Lua",
+        "stars": "2,209",
+        "crawled_at": "2026-12-13T04:56:30.951733"
+      },
+      {
+        "name": "cloudflare /security-audit-skill",
+        "description": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
+        "language": "JavaScript",
+        "stars": "86,404",
+        "crawled_at": "2026-12-13T04:56:30.951913"
+      },
+      {
+        "name": "koala73 /worldmonitor",
+        "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
+        "language": "TypeScript",
+        "stars": "93,632",
+        "crawled_at": "2026-12-13T04:56:30.952094"
+      },
+      {
+        "name": "CopilotKit /OpenBot",
+        "description": "The open, self-hostable alternative to closed AI bots. Production-ready, fully customizable, and plugs into every stack: any agent, any model, any tool.",
+        "language": "TypeScript",
+        "stars": "15,574",
+        "crawled_at": "2026-12-13T04:56:30.952272"
+      },
+      {
+        "name": "NousResearch /hermes-agent",
+        "description": "The agent that grows with you",
+        "language": "Python",
+        "stars": "271,207",
+        "crawled_at": "2026-12-13T04:56:30.952466"
+      },
+      {
+        "name": "DietrichGebert /ponytail",
+        "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
+        "language": "JavaScript",
+        "stars": "210,800",
+        "crawled_at": "2026-12-13T04:56:30.952712"
       }
     ]
   }
