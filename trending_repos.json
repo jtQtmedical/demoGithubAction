@@ -1,80 +1,5 @@
 [
   {
-    "date": "2026-11-12",
-    "repos": [
-      {
-        "name": "GoogleChrome /modern-web-guidance-src",
-        "description": "Keep your coding agent up to date with the latest web best practices",
-        "language": "TypeScript",
-        "stars": "2,701",
-        "crawled_at": "2026-11-12T20:29:42.927083"
-      },
-      {
-        "name": "openai /codex-security",
-        "description": "OpenAI's Codex Security CLI and TypeScript SDK for finding, validating, and fixing security vulnerabilities. npm:https://www.npmjs.com/package/@openai/codex-security",
-        "language": "TypeScript",
-        "stars": "12,309",
-        "crawled_at": "2026-11-12T20:29:42.927283"
-      },
-      {
-        "name": "nvm-sh /nvm",
-        "description": "Node Version Manager - POSIX-compliant bash script to manage multiple active node.js versions.",
-        "language": "Shell",
-        "stars": "95,984",
-        "crawled_at": "2026-11-12T20:29:42.927466"
-      },
-      {
-        "name": "pookjw /HermesEnabler",
-        "description": "Enable Hermès Watch Faces on any Apple Watch devices",
-        "language": "Objective-C",
-        "stars": "1,487",
-        "crawled_at": "2026-11-12T20:29:42.927689"
-      },
-      {
-        "name": "we-promise /sure",
-        "description": "The personal finance app for everyone (by everyone)",
-        "language": "Ruby",
-        "stars": "13,787",
-        "crawled_at": "2026-11-12T20:29:42.927871"
-      },
-      {
-        "name": "QwenLM /qwen-code",
-        "description": "An open-source AI coding agent that lives in your terminal.",
-        "language": "TypeScript",
-        "stars": "29,730",
-        "crawled_at": "2026-11-12T20:29:42.928056"
-      },
-      {
-        "name": "ashhart /TensorFold",
-        "description": "LLM Inference Engine for Metal, CUDA and Vulkan.",
-        "language": "Zig",
-        "stars": "1,906",
-        "crawled_at": "2026-11-12T20:29:42.928276"
-      },
-      {
-        "name": "nodejs /node",
-        "description": "Node.js JavaScript runtime ✨🐢🚀✨",
-        "language": "JavaScript",
-        "stars": "123,565",
-        "crawled_at": "2026-11-12T20:29:42.928495"
-      },
-      {
-        "name": "addyosmani /agent-skills",
-        "description": "Production-grade engineering skills for AI coding agents.",
-        "language": "JavaScript",
-        "stars": "116,586",
-        "crawled_at": "2026-11-12T20:29:42.928696"
-      },
-      {
-        "name": "meta /astryx",
-        "description": "An open source design system that's fully customizable and agent ready",
-        "language": "TypeScript",
-        "stars": "26,365",
-        "crawled_at": "2026-11-12T20:29:42.928881"
-      }
-    ]
-  },
-  {
     "date": "2026-11-13",
     "repos": [
       {
@@ -2246,6 +2171,81 @@
         "language": "JavaScript",
         "stars": "210,800",
         "crawled_at": "2026-12-13T04:56:30.952712"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-14",
+    "repos": [
+      {
+        "name": "mksglu /context-mode",
+        "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+        "language": "JavaScript",
+        "stars": "39,311",
+        "crawled_at": "2026-12-14T04:00:07.919304"
+      },
+      {
+        "name": "DietrichGebert /ponytail",
+        "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
+        "language": "JavaScript",
+        "stars": "212,235",
+        "crawled_at": "2026-12-14T04:00:07.919519"
+      },
+      {
+        "name": "cloudflare /security-audit-skill",
+        "description": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
+        "language": "JavaScript",
+        "stars": "87,158",
+        "crawled_at": "2026-12-14T04:00:07.919669"
+      },
+      {
+        "name": "twobirdsfly /Hentai-Park",
+        "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
+        "language": "TypeScript",
+        "stars": "12,325",
+        "crawled_at": "2026-12-14T04:00:07.919812"
+      },
+      {
+        "name": "koala73 /worldmonitor",
+        "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
+        "language": "TypeScript",
+        "stars": "94,310",
+        "crawled_at": "2026-12-14T04:00:07.919952"
+      },
+      {
+        "name": "KeygraphHQ /shannon",
+        "description": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
+        "language": "TypeScript",
+        "stars": "53,527",
+        "crawled_at": "2026-12-14T04:00:07.920091"
+      },
+      {
+        "name": "AlexsJones /llmfit",
+        "description": "Hundreds of models & providers. One command to find what runs on your hardware.",
+        "language": "Rust",
+        "stars": "40,300",
+        "crawled_at": "2026-12-14T04:00:07.920265"
+      },
+      {
+        "name": "NousResearch /hermes-agent",
+        "description": "The agent that grows with you",
+        "language": "Python",
+        "stars": "271,749",
+        "crawled_at": "2026-12-14T04:00:07.920419"
+      },
+      {
+        "name": "shiyu-coder /Kronos",
+        "description": "Kronos: A Foundation Model for the Language of Financial Markets",
+        "language": "Python",
+        "stars": "49,135",
+        "crawled_at": "2026-12-14T04:00:07.920565"
+      },
+      {
+        "name": "MervinPraison /PraisonAI",
+        "description": "Private AI agents for highly regulated teams, and for anyone who wants AI on their own computer. Open-source Python agent framework that runs fully offline.",
+        "language": "Python",
+        "stars": "10,352",
+        "crawled_at": "2026-12-14T04:00:07.920707"
       }
     ]
   }
