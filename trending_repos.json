@@ -1,80 +1,5 @@
 [
   {
-    "date": "2026-11-13",
-    "repos": [
-      {
-        "name": "alibaba /open-code-review",
-        "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
-        "language": "Go",
-        "stars": "50,475",
-        "crawled_at": "2026-11-13T20:05:35.227130"
-      },
-      {
-        "name": "GoogleChrome /modern-web-guidance-src",
-        "description": "Keep your coding agent up to date with the latest web best practices",
-        "language": "TypeScript",
-        "stars": "4,640",
-        "crawled_at": "2026-11-13T20:05:35.227300"
-      },
-      {
-        "name": "openai /codex-security",
-        "description": "OpenAI's Codex Security CLI and TypeScript SDK for finding, validating, and fixing security vulnerabilities. npm:https://www.npmjs.com/package/@openai/codex-security",
-        "language": "TypeScript",
-        "stars": "13,033",
-        "crawled_at": "2026-11-13T20:05:35.227462"
-      },
-      {
-        "name": "ZhuLinsen /daily_stock_analysis",
-        "description": "LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。 LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision dashboard, automated notifications, and cost-free scheduled runs.",
-        "language": "Python",
-        "stars": "71,496",
-        "crawled_at": "2026-11-13T20:05:35.227654"
-      },
-      {
-        "name": "we-promise /sure",
-        "description": "The personal finance app for everyone (by everyone)",
-        "language": "Ruby",
-        "stars": "14,619",
-        "crawled_at": "2026-11-13T20:05:35.227828"
-      },
-      {
-        "name": "backnotprop /plannotator",
-        "description": "The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share with team, and send all feedback to agents with one click.",
-        "language": "TypeScript",
-        "stars": "10,382",
-        "crawled_at": "2026-11-13T20:05:35.227984"
-      },
-      {
-        "name": "louislam /uptime-kuma",
-        "description": "A fancy self-hosted monitoring tool",
-        "language": "JavaScript",
-        "stars": "93,786",
-        "crawled_at": "2026-11-13T20:05:35.228173"
-      },
-      {
-        "name": "block /buzz",
-        "description": "A hive mind communication platform",
-        "language": "Rust",
-        "stars": "37,258",
-        "crawled_at": "2026-11-13T20:05:35.228327"
-      },
-      {
-        "name": "tradermonty /claude-trading-skills",
-        "description": "Claude Code skills for equity investors and traders — market analysis, technical charting, economic calendars, screeners, and trading strategy development.",
-        "language": "Python",
-        "stars": "4,078",
-        "crawled_at": "2026-11-13T20:05:35.228482"
-      },
-      {
-        "name": "tailscale /tailcat",
-        "description": "like netcat, but over Tailscale's data plane, without Tailscale's control plane",
-        "language": "Go",
-        "stars": "9,371",
-        "crawled_at": "2026-11-13T20:05:35.228639"
-      }
-    ]
-  },
-  {
     "date": "2026-11-14",
     "repos": [
       {
@@ -2246,6 +2171,81 @@
         "language": "Python",
         "stars": "10,352",
         "crawled_at": "2026-12-14T04:00:07.920707"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-15",
+    "repos": [
+      {
+        "name": "heygen-com /hyperframes",
+        "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
+        "language": "TypeScript",
+        "stars": "105,564",
+        "crawled_at": "2026-12-15T10:21:35.101249"
+      },
+      {
+        "name": "mksglu /context-mode",
+        "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+        "language": "JavaScript",
+        "stars": "40,751",
+        "crawled_at": "2026-12-15T10:21:35.101453"
+      },
+      {
+        "name": "abhinavxd /libredesk",
+        "description": "Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot.",
+        "language": "Go",
+        "stars": "5,241",
+        "crawled_at": "2026-12-15T10:21:35.101632"
+      },
+      {
+        "name": "horizon-rust /horizon",
+        "description": "Minecraft 26.3 rewritten in Rust.",
+        "language": "Rust",
+        "stars": "13,386",
+        "crawled_at": "2026-12-15T10:21:35.101776"
+      },
+      {
+        "name": "openai /skills",
+        "description": "Skills Catalog for Codex",
+        "language": "Python",
+        "stars": "30,099",
+        "crawled_at": "2026-12-15T10:21:35.101915"
+      },
+      {
+        "name": "Alishahryar1 /free-claude-code",
+        "description": "Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)",
+        "language": "Python",
+        "stars": "80,304",
+        "crawled_at": "2026-12-15T10:21:35.102056"
+      },
+      {
+        "name": "twobirdsfly /Hentai-Park",
+        "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
+        "language": "TypeScript",
+        "stars": "16,340",
+        "crawled_at": "2026-12-15T10:21:35.102196"
+      },
+      {
+        "name": "AlexsJones /llmfit",
+        "description": "Hundreds of models & providers. One command to find what runs on your hardware.",
+        "language": "Rust",
+        "stars": "40,994",
+        "crawled_at": "2026-12-15T10:21:35.102365"
+      },
+      {
+        "name": "KeygraphHQ /shannon",
+        "description": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
+        "language": "TypeScript",
+        "stars": "54,342",
+        "crawled_at": "2026-12-15T10:21:35.102518"
+      },
+      {
+        "name": "NousResearch /hermes-agent",
+        "description": "The agent that grows with you",
+        "language": "Python",
+        "stars": "272,534",
+        "crawled_at": "2026-12-15T10:21:35.102665"
       }
     ]
   }
