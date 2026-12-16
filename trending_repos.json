@@ -1,80 +1,5 @@
 [
   {
-    "date": "2026-11-15",
-    "repos": [
-      {
-        "name": "dream-num /univer",
-        "description": "Build your own AI office with Univer Office SDK. Bring editing, calculation, collaboration, and file processing into your product for people and AI agents. Built on an extensible open-source core.",
-        "language": "TypeScript",
-        "stars": "25,462",
-        "crawled_at": "2026-11-15T19:08:28.238655"
-      },
-      {
-        "name": "ag-ui-protocol /ag-ui",
-        "description": "AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications.",
-        "language": "TypeScript",
-        "stars": "17,721",
-        "crawled_at": "2026-11-15T19:08:28.238787"
-      },
-      {
-        "name": "google-labs-code /stitch-skills",
-        "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
-        "language": "TypeScript",
-        "stars": "9,189",
-        "crawled_at": "2026-11-15T19:08:28.238919"
-      },
-      {
-        "name": "backnotprop /plannotator",
-        "description": "The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share with team, and send all feedback to agents with one click.",
-        "language": "TypeScript",
-        "stars": "11,732",
-        "crawled_at": "2026-11-15T19:08:28.239036"
-      },
-      {
-        "name": "ChromeDevTools /chrome-devtools-mcp",
-        "description": "Chrome DevTools for coding agents",
-        "language": "TypeScript",
-        "stars": "56,805",
-        "crawled_at": "2026-11-15T19:08:28.239152"
-      },
-      {
-        "name": "alibaba /open-code-review",
-        "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
-        "language": "Go",
-        "stars": "51,907",
-        "crawled_at": "2026-11-15T19:08:28.239269"
-      },
-      {
-        "name": "Tencent /LoopForge",
-        "description": "Self-hosted workflows for coding-agent delivery. Orchestrate CodeBuddy, Codex and Claude Code with scripts and human approval gates. Includes Local workflows for coding assistants.",
-        "language": "Go",
-        "stars": "1,353",
-        "crawled_at": "2026-11-15T19:08:28.239386"
-      },
-      {
-        "name": "ggml-org /ggml",
-        "description": "Tensor library for machine learning",
-        "language": "C++",
-        "stars": "15,858",
-        "crawled_at": "2026-11-15T19:08:28.239505"
-      },
-      {
-        "name": "elementalsouls /Claude-BugHunter",
-        "description": "A Claude Code skill bundle for bug hunting and external red-team work - 82 skills, 15 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
-        "language": "Python",
-        "stars": "6,192",
-        "crawled_at": "2026-11-15T19:08:28.239658"
-      },
-      {
-        "name": "GoogleChrome /modern-web-guidance-src",
-        "description": "Keep your coding agent up to date with the latest web best practices",
-        "language": "TypeScript",
-        "stars": "6,967",
-        "crawled_at": "2026-11-15T19:08:28.239776"
-      }
-    ]
-  },
-  {
     "date": "2026-11-16",
     "repos": [
       {
@@ -2246,6 +2171,81 @@
         "language": "Rust",
         "stars": "2,029",
         "crawled_at": "2026-12-16T06:08:39.044631"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-16",
+    "repos": [
+      {
+        "name": "openai /plugins",
+        "description": "OpenAI Plugins",
+        "language": "JavaScript",
+        "stars": "9,978",
+        "crawled_at": "2026-12-16T21:26:01.765936"
+      },
+      {
+        "name": "danieldaeschle /rusty-teams",
+        "description": "A fast, native Microsoft Teams chat client.",
+        "language": "Rust",
+        "stars": "2,527",
+        "crawled_at": "2026-12-16T21:26:01.766172"
+      },
+      {
+        "name": "heygen-com /hyperframes",
+        "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
+        "language": "TypeScript",
+        "stars": "108,411",
+        "crawled_at": "2026-12-16T21:26:01.766362"
+      },
+      {
+        "name": "shanraisshan /claude-code-best-practice",
+        "description": "from vibe coding to agentic engineering - practice makes claude perfect",
+        "language": "HTML",
+        "stars": "71,161",
+        "crawled_at": "2026-12-16T21:26:01.766542"
+      },
+      {
+        "name": "mattpocock /skills",
+        "description": "Skills for Real Engineers. Straight from my .agents directory.",
+        "language": "Shell",
+        "stars": "349,489",
+        "crawled_at": "2026-12-16T21:26:01.766763"
+      },
+      {
+        "name": "BitterSecurity /Decepticon",
+        "description": "Autonomous Hacking Agent for Red Team",
+        "language": "Python",
+        "stars": "17,746",
+        "crawled_at": "2026-12-16T21:26:01.766961"
+      },
+      {
+        "name": "Zaneris /passenger",
+        "description": "An open-source IDE for C# and .NET, built with Avalonia, for Windows, macOS and Linux: a Roslyn-powered editor, its own debugger with Hot Reload, a CPU and memory profiler, XAML tooling for Avalonia and WPF, and an MCP server for coding agents.",
+        "language": "C#",
+        "stars": "1,847",
+        "crawled_at": "2026-12-16T21:26:01.767143"
+      },
+      {
+        "name": "horizon-rust /horizon",
+        "description": "Minecraft 26.3 rewritten in Rust.",
+        "language": "Rust",
+        "stars": "14,754",
+        "crawled_at": "2026-12-16T21:26:01.767322"
+      },
+      {
+        "name": "jamwithai /production-agentic-rag-course",
+        "description": "無描述",
+        "language": "Python",
+        "stars": "10,851",
+        "crawled_at": "2026-12-16T21:26:01.767516"
+      },
+      {
+        "name": "vllm-project /vllm-ascend",
+        "description": "Community maintained hardware plugin for vLLM on Huawei Ascend",
+        "language": "Python",
+        "stars": "3,340",
+        "crawled_at": "2026-12-16T21:26:01.767732"
       }
     ]
   }
