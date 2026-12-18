@@ -1,80 +1,5 @@
 [
   {
-    "date": "2026-11-17",
-    "repos": [
-      {
-        "name": "elementalsouls /Claude-BugHunter",
-        "description": "A Claude Code skill bundle for bug hunting and external red-team work - 82 skills, 15 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
-        "language": "Python",
-        "stars": "9,023",
-        "crawled_at": "2026-11-17T21:23:35.124748"
-      },
-      {
-        "name": "mvanhorn /last30days-skill",
-        "description": "AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary",
-        "language": "Python",
-        "stars": "68,926",
-        "crawled_at": "2026-11-17T21:23:35.124866"
-      },
-      {
-        "name": "alibaba /open-code-review",
-        "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
-        "language": "Go",
-        "stars": "53,656",
-        "crawled_at": "2026-11-17T21:23:35.125012"
-      },
-      {
-        "name": "Tencent /LoopForge",
-        "description": "Self-hosted workflows for coding-agent delivery. Orchestrate CodeBuddy, Codex and Claude Code with scripts and human approval gates. Includes Local workflows for coding assistants.",
-        "language": "Go",
-        "stars": "3,049",
-        "crawled_at": "2026-11-17T21:23:35.125103"
-      },
-      {
-        "name": "dream-num /univer",
-        "description": "Build your own AI office with Univer Office SDK. Bring editing, calculation, collaboration, and file processing into your product for people and AI agents. Built on an extensible open-source core.",
-        "language": "TypeScript",
-        "stars": "28,847",
-        "crawled_at": "2026-11-17T21:23:35.125183"
-      },
-      {
-        "name": "getarcaneapp /arcane",
-        "description": "Modern Docker Management, Designed for Everyone",
-        "language": "Go",
-        "stars": "9,261",
-        "crawled_at": "2026-11-17T21:23:35.125263"
-      },
-      {
-        "name": "google-labs-code /stitch-skills",
-        "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
-        "language": "TypeScript",
-        "stars": "10,049",
-        "crawled_at": "2026-11-17T21:23:35.125395"
-      },
-      {
-        "name": "cursor /plugins",
-        "description": "Cursor plugin specification and official plugins",
-        "language": "TypeScript",
-        "stars": "16,854",
-        "crawled_at": "2026-11-17T21:23:35.125493"
-      },
-      {
-        "name": "obra /superpowers",
-        "description": "An agentic skills framework & software development methodology that works.",
-        "language": "Shell",
-        "stars": "319,230",
-        "crawled_at": "2026-11-17T21:23:35.125597"
-      },
-      {
-        "name": "ag-ui-protocol /ag-ui",
-        "description": "AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications.",
-        "language": "TypeScript",
-        "stars": "19,933",
-        "crawled_at": "2026-11-17T21:23:35.125705"
-      }
-    ]
-  },
-  {
     "date": "2026-11-18",
     "repos": [
       {
@@ -2246,6 +2171,81 @@
         "language": "Python",
         "stars": "18,898",
         "crawled_at": "2026-12-17T18:05:34.460223"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-18",
+    "repos": [
+      {
+        "name": "mattpocock /skills",
+        "description": "Skills for Real Engineers. Straight from my .agents directory.",
+        "language": "Shell",
+        "stars": "351,833",
+        "crawled_at": "2026-12-18T17:54:49.375971"
+      },
+      {
+        "name": "Leonxlnx /cinetic",
+        "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
+        "language": "TypeScript",
+        "stars": "3,683",
+        "crawled_at": "2026-12-18T17:54:49.376104"
+      },
+      {
+        "name": "openai /plugins",
+        "description": "OpenAI Plugins",
+        "language": "JavaScript",
+        "stars": "11,895",
+        "crawled_at": "2026-12-18T17:54:49.376192"
+      },
+      {
+        "name": "php /php-src",
+        "description": "The PHP Interpreter",
+        "language": "C",
+        "stars": "41,961",
+        "crawled_at": "2026-12-18T17:54:49.376276"
+      },
+      {
+        "name": "google-gemini /gemini-skills",
+        "description": "Skills for the Gemini API, SDK and model/agent interactions",
+        "language": "Python",
+        "stars": "6,478",
+        "crawled_at": "2026-12-18T17:54:49.376360"
+      },
+      {
+        "name": "commaai /openpilot",
+        "description": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
+        "language": "Python",
+        "stars": "65,732",
+        "crawled_at": "2026-12-18T17:54:49.376445"
+      },
+      {
+        "name": "shanraisshan /claude-code-best-practice",
+        "description": "from vibe coding to agentic engineering - practice makes claude perfect",
+        "language": "HTML",
+        "stars": "73,299",
+        "crawled_at": "2026-12-18T17:54:49.376532"
+      },
+      {
+        "name": "obra /superpowers",
+        "description": "An agentic skills framework & software development methodology that works.",
+        "language": "Shell",
+        "stars": "340,296",
+        "crawled_at": "2026-12-18T17:54:49.376636"
+      },
+      {
+        "name": "unitycatalog /unitycatalog",
+        "description": "Open, Multi-modal Catalog for Data & AI",
+        "language": "Java",
+        "stars": "3,871",
+        "crawled_at": "2026-12-18T17:54:49.376718"
+      },
+      {
+        "name": "fastrepl /anarlog",
+        "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
+        "language": "Rust",
+        "stars": "10,416",
+        "crawled_at": "2026-12-18T17:54:49.376820"
       }
     ]
   }
