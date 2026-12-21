@@ -1,80 +1,5 @@
 [
   {
-    "date": "2026-11-20",
-    "repos": [
-      {
-        "name": "elementalsouls /Claude-BugHunter",
-        "description": "A Claude Code skill bundle for bug hunting and external red-team work - 82 skills, 15 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
-        "language": "Python",
-        "stars": "13,986",
-        "crawled_at": "2026-11-20T20:47:21.876992"
-      },
-      {
-        "name": "obra /superpowers",
-        "description": "An agentic skills framework & software development methodology that works.",
-        "language": "Shell",
-        "stars": "322,764",
-        "crawled_at": "2026-11-20T20:47:21.877122"
-      },
-      {
-        "name": "HKUDS /CLI-Anything",
-        "description": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub:https://clianything.cc/",
-        "language": "Python",
-        "stars": "61,285",
-        "crawled_at": "2026-11-20T20:47:21.877216"
-      },
-      {
-        "name": "jingyaogong /minimind",
-        "description": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
-        "language": "Python",
-        "stars": "67,641",
-        "crawled_at": "2026-11-20T20:47:21.877310"
-      },
-      {
-        "name": "cursor /plugins",
-        "description": "Cursor plugin specification and official plugins",
-        "language": "TypeScript",
-        "stars": "17,798",
-        "crawled_at": "2026-11-20T20:47:21.877400"
-      },
-      {
-        "name": "firecrawl /firecrawl",
-        "description": "Knowledge infrastructure to make your agents smarter. Search, scrape and access 550+ data providers through one API.",
-        "language": "TypeScript",
-        "stars": "205,130",
-        "crawled_at": "2026-11-20T20:47:21.877494"
-      },
-      {
-        "name": "nginx /nginx",
-        "description": "The official NGINX Open Source repository.",
-        "language": "C",
-        "stars": "32,532",
-        "crawled_at": "2026-11-20T20:47:21.877583"
-      },
-      {
-        "name": "openvinotoolkit /openvino",
-        "description": "OpenVINO™ is an open source toolkit for optimizing and deploying AI inference",
-        "language": "C++",
-        "stars": "11,753",
-        "crawled_at": "2026-11-20T20:47:21.877671"
-      },
-      {
-        "name": "cathrynlavery /diagram-design",
-        "description": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 45 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
-        "language": "HTML",
-        "stars": "69,215",
-        "crawled_at": "2026-11-20T20:47:21.877777"
-      },
-      {
-        "name": "mvanhorn /last30days-skill",
-        "description": "AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary",
-        "language": "Python",
-        "stars": "71,371",
-        "crawled_at": "2026-11-20T20:47:21.877863"
-      }
-    ]
-  },
-  {
     "date": "2026-11-21",
     "repos": [
       {
@@ -2246,6 +2171,81 @@
         "language": "Rust",
         "stars": "11,505",
         "crawled_at": "2026-12-20T17:31:17.246160"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-21",
+    "repos": [
+      {
+        "name": "Leonxlnx /cinetic",
+        "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
+        "language": "TypeScript",
+        "stars": "8,644",
+        "crawled_at": "2026-12-21T21:19:13.694197"
+      },
+      {
+        "name": "google /GNM",
+        "description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
+        "language": "Python",
+        "stars": "6,406",
+        "crawled_at": "2026-12-21T21:19:13.694316"
+      },
+      {
+        "name": "openhackai /OpenHack",
+        "description": "The #1 Open Source Pentest Harness",
+        "language": "TypeScript",
+        "stars": "3,947",
+        "crawled_at": "2026-12-21T21:19:13.694414"
+      },
+      {
+        "name": "debpalash /VoiceStudio",
+        "description": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
+        "language": "Python",
+        "stars": "132,983",
+        "crawled_at": "2026-12-21T21:19:13.694550"
+      },
+      {
+        "name": "fastrepl /anarlog",
+        "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
+        "language": "Rust",
+        "stars": "12,445",
+        "crawled_at": "2026-12-21T21:19:13.694673"
+      },
+      {
+        "name": "HKUDS /Vibe-Trading",
+        "description": "\"Vibe-Trading: Your Personal Trading Agent\"",
+        "language": "Python",
+        "stars": "41,621",
+        "crawled_at": "2026-12-21T21:19:13.694780"
+      },
+      {
+        "name": "NVIDIA /garak",
+        "description": "the LLM vulnerability scanner",
+        "language": "Python",
+        "stars": "11,782",
+        "crawled_at": "2026-12-21T21:19:13.694879"
+      },
+      {
+        "name": "scenario-labs /skills",
+        "description": "Get production-ready images, video, audio, and 3D from any AI agent: skills that pick the right model, price before spending, and keep characters and brands consistent through the Scenario MCP, plus expert teams that drive Blender, Maya, ZBrush, Unreal, and Unity.",
+        "language": "Python",
+        "stars": "5,604",
+        "crawled_at": "2026-12-21T21:19:13.694994"
+      },
+      {
+        "name": "affaan-m /ECC",
+        "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
+        "language": "JavaScript",
+        "stars": "326,240",
+        "crawled_at": "2026-12-21T21:19:13.695141"
+      },
+      {
+        "name": "1jehuang /jcode",
+        "description": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
+        "language": "Rust",
+        "stars": "23,397",
+        "crawled_at": "2026-12-21T21:19:13.695273"
       }
     ]
   }
