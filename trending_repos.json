@@ -1,80 +1,5 @@
 [
   {
-    "date": "2026-11-24",
-    "repos": [
-      {
-        "name": "elementalsouls /Claude-BugHunter",
-        "description": "A Claude Code skill bundle for bug hunting and external red-team work - 84 skills, 15 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
-        "language": "Python",
-        "stars": "21,366",
-        "crawled_at": "2026-11-24T22:47:24.606109"
-      },
-      {
-        "name": "obra /superpowers",
-        "description": "An agentic skills framework & software development methodology that works.",
-        "language": "Shell",
-        "stars": "325,752",
-        "crawled_at": "2026-11-24T22:47:24.606234"
-      },
-      {
-        "name": "HKUDS /CLI-Anything",
-        "description": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub:https://clianything.cc/",
-        "language": "Python",
-        "stars": "64,677",
-        "crawled_at": "2026-11-24T22:47:24.606343"
-      },
-      {
-        "name": "jingyaogong /minimind",
-        "description": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
-        "language": "Python",
-        "stars": "70,140",
-        "crawled_at": "2026-11-24T22:47:24.606432"
-      },
-      {
-        "name": "cursor /plugins",
-        "description": "Cursor plugin specification and official plugins",
-        "language": "TypeScript",
-        "stars": "19,170",
-        "crawled_at": "2026-11-24T22:47:24.606515"
-      },
-      {
-        "name": "firecrawl /firecrawl",
-        "description": "Knowledge infrastructure to make your agents smarter. Search, scrape and access 550+ data providers through one API.",
-        "language": "TypeScript",
-        "stars": "208,876",
-        "crawled_at": "2026-11-24T22:47:24.606605"
-      },
-      {
-        "name": "nginx /nginx",
-        "description": "The official NGINX Open Source repository.",
-        "language": "C",
-        "stars": "33,207",
-        "crawled_at": "2026-11-24T22:47:24.606689"
-      },
-      {
-        "name": "openvinotoolkit /openvino",
-        "description": "OpenVINO™ is an open source toolkit for optimizing and deploying AI inference",
-        "language": "C++",
-        "stars": "12,446",
-        "crawled_at": "2026-11-24T22:47:24.606773"
-      },
-      {
-        "name": "cathrynlavery /diagram-design",
-        "description": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 52 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
-        "language": "HTML",
-        "stars": "71,963",
-        "crawled_at": "2026-11-24T22:47:24.606877"
-      },
-      {
-        "name": "mvanhorn /last30days-skill",
-        "description": "AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary",
-        "language": "Python",
-        "stars": "74,154",
-        "crawled_at": "2026-11-24T22:47:24.606964"
-      }
-    ]
-  },
-  {
     "date": "2026-11-25",
     "repos": [
       {
@@ -2246,6 +2171,81 @@
         "language": "Go",
         "stars": "60,773",
         "crawled_at": "2026-12-24T19:16:51.999297"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-25",
+    "repos": [
+      {
+        "name": "ccch1mneyyy /dsh-Go",
+        "description": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。",
+        "language": "Dart",
+        "stars": "77,380",
+        "crawled_at": "2026-12-25T19:04:19.051563"
+      },
+      {
+        "name": "google-gemini /demolab",
+        "description": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
+        "language": "JavaScript",
+        "stars": "10,051",
+        "crawled_at": "2026-12-25T19:04:19.051706"
+      },
+      {
+        "name": "alibaba /open-code-review",
+        "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
+        "language": "Go",
+        "stars": "61,196",
+        "crawled_at": "2026-12-25T19:04:19.051831"
+      },
+      {
+        "name": "mlflow /mlflow",
+        "description": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.",
+        "language": "Python",
+        "stars": "30,244",
+        "crawled_at": "2026-12-25T19:04:19.051958"
+      },
+      {
+        "name": "nextlevelbuilder /ui-ux-pro-max-skill",
+        "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+        "language": "Python",
+        "stars": "171,499",
+        "crawled_at": "2026-12-25T19:04:19.052077"
+      },
+      {
+        "name": "kalil0321 /reverse-api-engineer",
+        "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+        "language": "Python",
+        "stars": "11,251",
+        "crawled_at": "2026-12-25T19:04:19.052208"
+      },
+      {
+        "name": "Gamer92000 /echo-dot-assist",
+        "description": "Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon's mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. Multiroom music via Music Assistant, Bluetooth speaker and proxy, no cloud.",
+        "language": "C",
+        "stars": "3,661",
+        "crawled_at": "2026-12-25T19:04:19.052377"
+      },
+      {
+        "name": "ccch1mneyyy /dsh-TUI",
+        "description": "DSH's officially top-recommended TUI plugin — high performance, low overhead, cute pixel whale, smooth mouse interaction. One-command install via npm. / DSH 官方首推的 TUI 插件，高性能低占用，可爱像素鲸鱼，流畅鼠标交互，npm 一键安装",
+        "language": "TypeScript",
+        "stars": "9,604",
+        "crawled_at": "2026-12-25T19:04:19.052501"
+      },
+      {
+        "name": "pydantic /monty",
+        "description": "A secure Python sandbox, written in Rust, for code written by AI.",
+        "language": "Rust",
+        "stars": "10,142",
+        "crawled_at": "2026-12-25T19:04:19.052657"
+      },
+      {
+        "name": "armanlife /arman-vpn-client",
+        "description": "Unofficial Firefox VPN client for Android, Windows, macOS, and Linux. Works with your Mozilla account.",
+        "language": "Go",
+        "stars": "2,379",
+        "crawled_at": "2026-12-25T19:04:19.052778"
       }
     ]
   }
