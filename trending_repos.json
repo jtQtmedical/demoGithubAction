@@ -1,80 +1,5 @@
 [
   {
-    "date": "2026-11-25",
-    "repos": [
-      {
-        "name": "elementalsouls /Claude-BugHunter",
-        "description": "A Claude Code skill bundle for bug hunting and external red-team work - 84 skills, 15 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
-        "language": "Python",
-        "stars": "22,850",
-        "crawled_at": "2026-11-25T22:00:24.070903"
-      },
-      {
-        "name": "obra /superpowers",
-        "description": "An agentic skills framework & software development methodology that works.",
-        "language": "Shell",
-        "stars": "326,545",
-        "crawled_at": "2026-11-25T22:00:24.071097"
-      },
-      {
-        "name": "HKUDS /CLI-Anything",
-        "description": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub:https://clianything.cc/",
-        "language": "Python",
-        "stars": "65,617",
-        "crawled_at": "2026-11-25T22:00:24.071228"
-      },
-      {
-        "name": "jingyaogong /minimind",
-        "description": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
-        "language": "Python",
-        "stars": "70,897",
-        "crawled_at": "2026-11-25T22:00:24.071352"
-      },
-      {
-        "name": "cursor /plugins",
-        "description": "Cursor plugin specification and official plugins",
-        "language": "TypeScript",
-        "stars": "19,510",
-        "crawled_at": "2026-11-25T22:00:24.071475"
-      },
-      {
-        "name": "firecrawl /firecrawl",
-        "description": "Knowledge infrastructure to make your agents smarter. Search, scrape and access 550+ data providers through one API.",
-        "language": "TypeScript",
-        "stars": "209,948",
-        "crawled_at": "2026-11-25T22:00:24.071595"
-      },
-      {
-        "name": "nginx /nginx",
-        "description": "The official NGINX Open Source repository.",
-        "language": "C",
-        "stars": "33,352",
-        "crawled_at": "2026-11-25T22:00:24.071714"
-      },
-      {
-        "name": "openvinotoolkit /openvino",
-        "description": "OpenVINO™ is an open source toolkit for optimizing and deploying AI inference",
-        "language": "C++",
-        "stars": "12,637",
-        "crawled_at": "2026-11-25T22:00:24.071832"
-      },
-      {
-        "name": "cathrynlavery /diagram-design",
-        "description": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 52 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
-        "language": "HTML",
-        "stars": "72,938",
-        "crawled_at": "2026-11-25T22:00:24.072002"
-      },
-      {
-        "name": "mvanhorn /last30days-skill",
-        "description": "AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary",
-        "language": "Python",
-        "stars": "75,035",
-        "crawled_at": "2026-11-25T22:00:24.072129"
-      }
-    ]
-  },
-  {
     "date": "2026-11-26",
     "repos": [
       {
@@ -2246,6 +2171,81 @@
         "language": "Go",
         "stars": "2,379",
         "crawled_at": "2026-12-25T19:04:19.052778"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-26",
+    "repos": [
+      {
+        "name": "Thysrael /Horizon",
+        "description": "📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达",
+        "language": "Python",
+        "stars": "19,292",
+        "crawled_at": "2026-12-26T17:51:56.308630"
+      },
+      {
+        "name": "0x0funky /agent-sprite-forge",
+        "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+        "language": "Python",
+        "stars": "7,885",
+        "crawled_at": "2026-12-26T17:51:56.308794"
+      },
+      {
+        "name": "nextlevelbuilder /ui-ux-pro-max-skill",
+        "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+        "language": "Python",
+        "stars": "172,697",
+        "crawled_at": "2026-12-26T17:51:56.308937"
+      },
+      {
+        "name": "google /or-tools",
+        "description": "Google's Operations Research tools:",
+        "language": "C++",
+        "stars": "15,139",
+        "crawled_at": "2026-12-26T17:51:56.309095"
+      },
+      {
+        "name": "kalil0321 /reverse-api-engineer",
+        "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+        "language": "Python",
+        "stars": "12,530",
+        "crawled_at": "2026-12-26T17:51:56.309241"
+      },
+      {
+        "name": "anthropics /claude-code-action",
+        "description": "無描述",
+        "language": "TypeScript",
+        "stars": "10,937",
+        "crawled_at": "2026-12-26T17:51:56.309402"
+      },
+      {
+        "name": "thesysdev /openui",
+        "description": "The Open Standard for Generative UI",
+        "language": "TypeScript",
+        "stars": "26,603",
+        "crawled_at": "2026-12-26T17:51:56.309544"
+      },
+      {
+        "name": "alibaba /open-code-review",
+        "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
+        "language": "Go",
+        "stars": "61,746",
+        "crawled_at": "2026-12-26T17:51:56.309687"
+      },
+      {
+        "name": "google-gemini /demolab",
+        "description": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
+        "language": "JavaScript",
+        "stars": "10,662",
+        "crawled_at": "2026-12-26T17:51:56.309829"
+      },
+      {
+        "name": "future-agi /future-agi",
+        "description": "Open-source, end-to-end platform for evaluating, observing, and improving LLM and AI agent applications. Tracing · Evals · Simulations · Datasets · Gateway · Guardrails. Self-hostable. Apache 2.0.",
+        "language": "Python",
+        "stars": "6,329",
+        "crawled_at": "2026-12-26T17:51:56.309968"
       }
     ]
   }
