@@ -1,80 +1,5 @@
 [
   {
-    "date": "2026-11-29",
-    "repos": [
-      {
-        "name": "elementalsouls /Claude-BugHunter",
-        "description": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
-        "language": "Python",
-        "stars": "28,410",
-        "crawled_at": "2026-11-29T20:58:58.440144"
-      },
-      {
-        "name": "obra /superpowers",
-        "description": "An agentic skills framework & software development methodology that works.",
-        "language": "Shell",
-        "stars": "329,798",
-        "crawled_at": "2026-11-29T20:58:58.440397"
-      },
-      {
-        "name": "HKUDS /CLI-Anything",
-        "description": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub:https://clianything.cc/",
-        "language": "Python",
-        "stars": "68,098",
-        "crawled_at": "2026-11-29T20:58:58.440596"
-      },
-      {
-        "name": "jingyaogong /minimind",
-        "description": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
-        "language": "Python",
-        "stars": "72,936",
-        "crawled_at": "2026-11-29T20:58:58.440783"
-      },
-      {
-        "name": "cursor /plugins",
-        "description": "Cursor plugin specification and official plugins",
-        "language": "TypeScript",
-        "stars": "20,351",
-        "crawled_at": "2026-11-29T20:58:58.440966"
-      },
-      {
-        "name": "firecrawl /firecrawl",
-        "description": "Knowledge infrastructure to make your agents smarter. Search, scrape and access 550+ data providers through one API.",
-        "language": "TypeScript",
-        "stars": "212,878",
-        "crawled_at": "2026-11-29T20:58:58.441150"
-      },
-      {
-        "name": "nginx /nginx",
-        "description": "The official NGINX Open Source repository.",
-        "language": "C",
-        "stars": "33,851",
-        "crawled_at": "2026-11-29T20:58:58.441329"
-      },
-      {
-        "name": "openvinotoolkit /openvino",
-        "description": "OpenVINO™ is an open source toolkit for optimizing and deploying AI inference",
-        "language": "C++",
-        "stars": "13,145",
-        "crawled_at": "2026-11-29T20:58:58.441526"
-      },
-      {
-        "name": "cathrynlavery /diagram-design",
-        "description": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 52 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
-        "language": "HTML",
-        "stars": "75,407",
-        "crawled_at": "2026-11-29T20:58:58.441749"
-      },
-      {
-        "name": "mvanhorn /last30days-skill",
-        "description": "AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary",
-        "language": "Python",
-        "stars": "77,387",
-        "crawled_at": "2026-11-29T20:58:58.441928"
-      }
-    ]
-  },
-  {
     "date": "2026-12-01",
     "repos": [
       {
@@ -2246,6 +2171,81 @@
         "language": "JavaScript",
         "stars": "17,198",
         "crawled_at": "2026-12-29T20:30:20.146649"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-30",
+    "repos": [
+      {
+        "name": "cursor /plugins",
+        "description": "Cursor plugin specification and official plugins",
+        "language": "TypeScript",
+        "stars": "32,578",
+        "crawled_at": "2026-12-30T23:34:00.284166"
+      },
+      {
+        "name": "0x0funky /agent-sprite-forge",
+        "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+        "language": "Python",
+        "stars": "14,727",
+        "crawled_at": "2026-12-30T23:34:00.284319"
+      },
+      {
+        "name": "mattpocock /skills",
+        "description": "Skills for Real Engineers. Straight from my .agents directory.",
+        "language": "Shell",
+        "stars": "362,339",
+        "crawled_at": "2026-12-30T23:34:00.284508"
+      },
+      {
+        "name": "OpenBMB /VoxCPM",
+        "description": "VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design, and True-to-Life Cloning",
+        "language": "Python",
+        "stars": "46,662",
+        "crawled_at": "2026-12-30T23:34:00.284645"
+      },
+      {
+        "name": "pbakaus /impeccable",
+        "description": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
+        "language": "Rust",
+        "stars": "133,964",
+        "crawled_at": "2026-12-30T23:34:00.284780"
+      },
+      {
+        "name": "BitterSecurity /Decepticon",
+        "description": "Autonomous Hacking Agent for Red Team",
+        "language": "Python",
+        "stars": "32,025",
+        "crawled_at": "2026-12-30T23:34:00.284921"
+      },
+      {
+        "name": "infiniflow /ragflow",
+        "description": "RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.",
+        "language": "Go",
+        "stars": "97,189",
+        "crawled_at": "2026-12-30T23:34:00.285058"
+      },
+      {
+        "name": "thisnick /agent-wechat",
+        "description": "Paused. Updates: thisnick.me/updates",
+        "language": "HTML",
+        "stars": "5,772",
+        "crawled_at": "2026-12-30T23:34:00.285195"
+      },
+      {
+        "name": "coreyhaines31 /marketingskills",
+        "description": "Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering.",
+        "language": "JavaScript",
+        "stars": "69,901",
+        "crawled_at": "2026-12-30T23:34:00.285363"
+      },
+      {
+        "name": "opendatalab /MinerU",
+        "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
+        "language": "Python",
+        "stars": "89,676",
+        "crawled_at": "2026-12-30T23:34:00.285513"
       }
     ]
   }
