@@ -1,80 +1,5 @@
 [
   {
-    "date": "2026-12-02",
-    "repos": [
-      {
-        "name": "elementalsouls /Claude-BugHunter",
-        "description": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
-        "language": "Python",
-        "stars": "32,410",
-        "crawled_at": "2026-12-02T11:21:17.448853"
-      },
-      {
-        "name": "obra /superpowers",
-        "description": "An agentic skills framework & software development methodology that works.",
-        "language": "Shell",
-        "stars": "330,986",
-        "crawled_at": "2026-12-02T11:21:17.449057"
-      },
-      {
-        "name": "HKUDS /CLI-Anything",
-        "description": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub:https://clianything.cc/",
-        "language": "Python",
-        "stars": "69,690",
-        "crawled_at": "2026-12-02T11:21:17.449220"
-      },
-      {
-        "name": "jingyaogong /minimind",
-        "description": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
-        "language": "Python",
-        "stars": "74,600",
-        "crawled_at": "2026-12-02T11:21:17.449365"
-      },
-      {
-        "name": "cursor /plugins",
-        "description": "Cursor plugin specification and official plugins",
-        "language": "TypeScript",
-        "stars": "20,956",
-        "crawled_at": "2026-12-02T11:21:17.449508"
-      },
-      {
-        "name": "firecrawl /firecrawl",
-        "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
-        "language": "TypeScript",
-        "stars": "214,910",
-        "crawled_at": "2026-12-02T11:21:17.449648"
-      },
-      {
-        "name": "nginx /nginx",
-        "description": "The official NGINX Open Source repository.",
-        "language": "C",
-        "stars": "34,209",
-        "crawled_at": "2026-12-02T11:21:17.449785"
-      },
-      {
-        "name": "openvinotoolkit /openvino",
-        "description": "OpenVINO™ is an open source toolkit for optimizing and deploying AI inference",
-        "language": "C++",
-        "stars": "13,543",
-        "crawled_at": "2026-12-02T11:21:17.449923"
-      },
-      {
-        "name": "cathrynlavery /diagram-design",
-        "description": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
-        "language": "HTML",
-        "stars": "77,501",
-        "crawled_at": "2026-12-02T11:21:17.450110"
-      },
-      {
-        "name": "mvanhorn /last30days-skill",
-        "description": "AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary",
-        "language": "Python",
-        "stars": "79,246",
-        "crawled_at": "2026-12-02T11:21:17.450252"
-      }
-    ]
-  },
-  {
     "date": "2026-12-03",
     "repos": [
       {
@@ -2246,6 +2171,81 @@
         "language": "Rust",
         "stars": "7,589",
         "crawled_at": "2026-12-31T20:16:27.758236"
+      }
+    ]
+  },
+  {
+    "date": "2027-01-01",
+    "repos": [
+      {
+        "name": "physicsdolphin /nv-uefi-unlocker",
+        "description": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 Series.",
+        "language": "Rust",
+        "stars": "9,275",
+        "crawled_at": "2027-01-01T20:33:51.980841"
+      },
+      {
+        "name": "mattpocock /skills",
+        "description": "Skills for Real Engineers. Straight from my .agents directory.",
+        "language": "Shell",
+        "stars": "364,583",
+        "crawled_at": "2027-01-01T20:33:51.981029"
+      },
+      {
+        "name": "firecrawl /firecrawl",
+        "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+        "language": "TypeScript",
+        "stars": "228,194",
+        "crawled_at": "2027-01-01T20:33:51.981160"
+      },
+      {
+        "name": "t8y2 /motty",
+        "description": "SSH, SFTP, port forwarding, VNC/RDP, AI assistant and MCP in one native window — Go desktop app on Viva, no webview. Also runs in a browser via Docker.",
+        "language": "Go",
+        "stars": "6,842",
+        "crawled_at": "2027-01-01T20:33:51.981287"
+      },
+      {
+        "name": "AlexsJones /llmfit",
+        "description": "Hundreds of models & providers. One command to find what runs on your hardware.",
+        "language": "Rust",
+        "stars": "42,409",
+        "crawled_at": "2027-01-01T20:33:51.981440"
+      },
+      {
+        "name": "OpenBMB /MiniCPM-o",
+        "description": "See, listen, and speak while thinking and acting.",
+        "language": "Python",
+        "stars": "28,317",
+        "crawled_at": "2027-01-01T20:33:51.981573"
+      },
+      {
+        "name": "KeygraphHQ /shannon",
+        "description": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
+        "language": "TypeScript",
+        "stars": "56,376",
+        "crawled_at": "2027-01-01T20:33:51.981784"
+      },
+      {
+        "name": "soxoj /maigret",
+        "description": "🕵️‍♂️ Collect a dossier on a person by username from 30K websites",
+        "language": "Python",
+        "stars": "43,619",
+        "crawled_at": "2027-01-01T20:33:51.982061"
+      },
+      {
+        "name": "google /osv-scanner",
+        "description": "Vulnerability scanner written in Go which uses the data provided byhttps://osv.dev",
+        "language": "Go",
+        "stars": "12,562",
+        "crawled_at": "2027-01-01T20:33:51.982200"
+      },
+      {
+        "name": "LadybirdBrowser /ladybird",
+        "description": "Truly independent web browser",
+        "language": "Rust",
+        "stars": "73,558",
+        "crawled_at": "2027-01-01T20:33:51.982345"
       }
     ]
   }
